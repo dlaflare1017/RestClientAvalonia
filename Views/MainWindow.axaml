@@ -1,0 +1,123 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        x:Class="StudentPayment.AvaloniaClient.Views.MainWindow"
+        Width="1100" Height="650"
+        Title="Student Payment - Avalonia Client">
+
+  <Grid Margin="10">
+    <Grid.RowDefinitions>
+      <RowDefinition Height="Auto"/>
+      <RowDefinition Height="*"/>
+    </Grid.RowDefinitions>
+
+    <!-- Общая строка ошибок -->
+    <TextBlock Grid.Row="0"
+               Margin="0,0,0,8"
+               Foreground="Red"
+               Text="{Binding ErrorMessage}"/>
+
+    <TabControl Grid.Row="1">
+
+      <!-- Вкладка Студенты -->
+      <TabItem Header="Students">
+        <Grid RowDefinitions="Auto,*">
+          <!-- Панель команд -->
+          <StackPanel Orientation="Horizontal" Spacing="8" Margin="0,0,0,8">
+            <Button Content="Обновить" Command="{Binding ReloadCommand}" />
+            <Button Content="Добавить" Command="{Binding AddCommand}" />
+            <Button Content="Сохранить" Command="{Binding SaveCommand}" />
+            <Button Content="Удалить" Command="{Binding DeleteCommand}" />
+          </StackPanel>
+
+          <!-- Основной контент -->
+          <Grid Grid.Row="1" ColumnDefinitions="2*,*" Margin="0,0,0,0">
+            <!-- Таблица студентов -->
+            <DataGrid ItemsSource="{Binding Students}"
+                      SelectedItem="{Binding SelectedStudent}"
+                      AutoGenerateColumns="False"
+                      IsReadOnly="False"
+                      GridLinesVisibility="All"
+                      BorderThickness="1">
+              <DataGrid.Columns>
+                <DataGridTextColumn Header="Id" Binding="{Binding Id}" IsReadOnly="True" />
+                <DataGridTextColumn Header="ФИО" Binding="{Binding FullName}" />
+                <DataGridTextColumn Header="Год поступления" Binding="{Binding AdmissionYear}" />
+                <DataGridTextColumn Header="Спец. код" Binding="{Binding SpecialtyCode}" />
+                <DataGridTextColumn Header="Оплачено" Binding="{Binding PaidAmount}" />
+              </DataGrid.Columns>
+            </DataGrid>
+
+            <!-- Детали выбранного студента -->
+            <StackPanel Grid.Column="1" Margin="10,0,0,0" Spacing="8">
+              <TextBlock Text="Данные студента" FontWeight="Bold" Margin="0,0,0,8" />
+
+              <TextBlock Text="Id"/>
+              <TextBox IsReadOnly="True" Text="{Binding SelectedStudent.Id}" />
+
+              <TextBlock Text="ФИО"/>
+              <TextBox Text="{Binding SelectedStudent.FullName}" />
+
+              <TextBlock Text="Год поступления"/>
+              <TextBox Text="{Binding SelectedStudent.AdmissionYear}" />
+
+              <TextBlock Text="Специальность (код)"/>
+              <TextBox Text="{Binding SelectedStudent.SpecialtyCode}" />
+
+              <TextBlock Text="Оплачено"/>
+              <TextBox Text="{Binding SelectedStudent.PaidAmount}" />
+            </StackPanel>
+          </Grid>
+        </Grid>
+      </TabItem>
+
+      <!-- Вкладка Прайс-лист -->
+      <TabItem Header="Price lists">
+        <Grid RowDefinitions="Auto,*">
+          <!-- Панель команд -->
+          <StackPanel Orientation="Horizontal" Spacing="8" Margin="0,0,0,8">
+            <!-- Reload тот же, т.к. грузит и студентов, и прайс-лист -->
+            <Button Content="Обновить" Command="{Binding ReloadCommand}" />
+            <Button Content="Добавить" Command="{Binding AddPriceCommand}" />
+            <Button Content="Сохранить" Command="{Binding SavePriceCommand}" />
+            <Button Content="Удалить" Command="{Binding DeletePriceCommand}" />
+          </StackPanel>
+
+          <!-- Контент -->
+          <Grid Grid.Row="1" ColumnDefinitions="2*,*" Margin="0,0,0,0">
+            <!-- Таблица прайс-листа -->
+            <DataGrid ItemsSource="{Binding PriceLists}"
+                      SelectedItem="{Binding SelectedPriceList}"
+                      AutoGenerateColumns="False"
+                      IsReadOnly="False"
+                      GridLinesVisibility="All"
+                      BorderThickness="1">
+              <DataGrid.Columns>
+                <DataGridTextColumn Header="Код" Binding="{Binding SpecialtyCode}" />
+                <DataGridTextColumn Header="Специальность" Binding="{Binding SpecialtyName}" />
+                <DataGridTextColumn Header="Годовая стоимость" Binding="{Binding AnnualFee}" />
+              </DataGrid.Columns>
+            </DataGrid>
+
+            <!-- Детали записи прайс-листа -->
+            <StackPanel Grid.Column="1" Margin="10,0,0,0" Spacing="8">
+              <TextBlock Text="Прайс-лист" FontWeight="Bold" Margin="0,0,0,8" />
+
+              <TextBlock Text="Код специальности"/>
+              <TextBox Text="{Binding SelectedPriceList.SpecialtyCode}" />
+
+              <TextBlock Text="Название специальности"/>
+              <TextBox Text="{Binding SelectedPriceList.SpecialtyName}" />
+
+              <TextBlock Text="Годовая стоимость"/>
+              <TextBox Text="{Binding SelectedPriceList.AnnualFee}" />
+            </StackPanel>
+          </Grid>
+        </Grid>
+      </TabItem>
+
+    </TabControl>
+  </Grid>
+</Window>

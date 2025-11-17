@@ -1,0 +1,378 @@
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/obj/Debug/net8.0/StudentPayment.AvaloniaClient.csproj.AssemblyReference.cache
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/obj/Debug/net8.0/Avalonia/Resources.Inputs.cache
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/obj/Debug/net8.0/Avalonia/resources
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/obj/Debug/net8.0/StudentPayment.AvaloniaClient.GeneratedMSBuildEditorConfig.editorconfig
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/obj/Debug/net8.0/StudentPayment.AvaloniaClient.AssemblyInfoInputs.cache
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/obj/Debug/net8.0/StudentPayment.AvaloniaClient.AssemblyInfo.cs
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/obj/Debug/net8.0/StudentPayment.AvaloniaClient.csproj.CoreCompileInputs.cache
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/obj/Debug/net8.0/Avalonia/references
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/obj/Debug/net8.0/Avalonia/original.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/obj/Debug/net8.0/Avalonia/original.pdb
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/obj/Debug/net8.0/Avalonia/original.ref.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/obj/Debug/net8.0/refint/StudentPayment.AvaloniaClient.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/StudentPayment.AvaloniaClient
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/StudentPayment.AvaloniaClient.deps.json
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/StudentPayment.AvaloniaClient.runtimeconfig.json
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/StudentPayment.AvaloniaClient.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/StudentPayment.AvaloniaClient.pdb
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Base.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Controls.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.DesignerSupport.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Dialogs.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Markup.Xaml.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Markup.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Metal.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.MicroCom.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.OpenGL.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Controls.ColorPicker.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Controls.DataGrid.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Desktop.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Diagnostics.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Fonts.Inter.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.FreeDesktop.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Native.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Remote.Protocol.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Skia.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Themes.Fluent.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Themes.Simple.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Win32.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.X11.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/HarfBuzzSharp.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/MicroCom.Runtime.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Microsoft.CodeAnalysis.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.Scripting.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Microsoft.CodeAnalysis.Scripting.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/SkiaSharp.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/System.IO.Pipelines.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Tmds.DBus.Protocol.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/win-arm64/native/av_libglesv2.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/win-x64/native/av_libglesv2.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/win-x86/native/av_libglesv2.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/osx/native/libAvaloniaNative.dylib
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/linux-arm/native/libHarfBuzzSharp.so
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/linux-arm64/native/libHarfBuzzSharp.so
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/linux-musl-x64/native/libHarfBuzzSharp.so
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/linux-x64/native/libHarfBuzzSharp.so
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/osx/native/libHarfBuzzSharp.dylib
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/win-arm64/native/libHarfBuzzSharp.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/win-x64/native/libHarfBuzzSharp.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/win-x86/native/libHarfBuzzSharp.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/linux-arm/native/libSkiaSharp.so
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/linux-arm64/native/libSkiaSharp.so
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/linux-musl-x64/native/libSkiaSharp.so
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/linux-x64/native/libSkiaSharp.so
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/osx/native/libSkiaSharp.dylib
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/win-arm64/native/libSkiaSharp.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/win-x64/native/libSkiaSharp.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/win-x86/native/libSkiaSharp.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/obj/Debug/net8.0/StudentPayment.AvaloniaClient.dll
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/obj/Debug/net8.0/StudentPayment.AvaloniaClient.pdb
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/obj/Debug/net8.0/StudentP.F772336F.Up2Date
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/obj/Debug/net8.0/StudentPayment.AvaloniaClient.genruntimeconfig.cache
+/Users/onetime/Downloads/StudentPayment.AvaloniaClient/obj/Debug/net8.0/ref/StudentPayment.AvaloniaClient.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/StudentPayment.AvaloniaClient
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/StudentPayment.AvaloniaClient.deps.json
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/StudentPayment.AvaloniaClient.runtimeconfig.json
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/StudentPayment.AvaloniaClient.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/StudentPayment.AvaloniaClient.pdb
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Base.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Controls.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.DesignerSupport.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Dialogs.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Markup.Xaml.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Markup.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Metal.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.MicroCom.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.OpenGL.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Controls.ColorPicker.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Controls.DataGrid.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Desktop.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Diagnostics.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Fonts.Inter.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.FreeDesktop.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Native.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Remote.Protocol.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Skia.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Themes.Fluent.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Themes.Simple.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.Win32.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Avalonia.X11.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/HarfBuzzSharp.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/MicroCom.Runtime.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Microsoft.CodeAnalysis.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.Scripting.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Microsoft.CodeAnalysis.Scripting.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/SkiaSharp.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/System.IO.Pipelines.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/Tmds.DBus.Protocol.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/win-arm64/native/av_libglesv2.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/win-x64/native/av_libglesv2.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/win-x86/native/av_libglesv2.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/osx/native/libAvaloniaNative.dylib
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/linux-arm/native/libHarfBuzzSharp.so
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/linux-arm64/native/libHarfBuzzSharp.so
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/linux-musl-x64/native/libHarfBuzzSharp.so
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/linux-x64/native/libHarfBuzzSharp.so
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/osx/native/libHarfBuzzSharp.dylib
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/win-arm64/native/libHarfBuzzSharp.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/win-x64/native/libHarfBuzzSharp.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/win-x86/native/libHarfBuzzSharp.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/linux-arm/native/libSkiaSharp.so
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/linux-arm64/native/libSkiaSharp.so
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/linux-musl-x64/native/libSkiaSharp.so
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/linux-x64/native/libSkiaSharp.so
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/osx/native/libSkiaSharp.dylib
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/win-arm64/native/libSkiaSharp.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/win-x64/native/libSkiaSharp.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/bin/Debug/net8.0/runtimes/win-x86/native/libSkiaSharp.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/obj/Debug/net8.0/StudentPayment.AvaloniaClient.csproj.AssemblyReference.cache
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/obj/Debug/net8.0/Avalonia/Resources.Inputs.cache
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/obj/Debug/net8.0/Avalonia/resources
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/obj/Debug/net8.0/StudentPayment.AvaloniaClient.GeneratedMSBuildEditorConfig.editorconfig
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/obj/Debug/net8.0/StudentPayment.AvaloniaClient.AssemblyInfoInputs.cache
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/obj/Debug/net8.0/StudentPayment.AvaloniaClient.AssemblyInfo.cs
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/obj/Debug/net8.0/StudentPayment.AvaloniaClient.csproj.CoreCompileInputs.cache
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/obj/Debug/net8.0/Avalonia/references
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/obj/Debug/net8.0/Avalonia/original.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/obj/Debug/net8.0/Avalonia/original.pdb
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/obj/Debug/net8.0/Avalonia/original.ref.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/obj/Debug/net8.0/refint/StudentPayment.AvaloniaClient.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/obj/Debug/net8.0/StudentPayment.AvaloniaClient.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/obj/Debug/net8.0/StudentPayment.AvaloniaClient.pdb
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/obj/Debug/net8.0/StudentP.F772336F.Up2Date
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/obj/Debug/net8.0/StudentPayment.AvaloniaClient.genruntimeconfig.cache
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient/obj/Debug/net8.0/ref/StudentPayment.AvaloniaClient.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/StudentPayment.AvaloniaClient
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/StudentPayment.AvaloniaClient.deps.json
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/StudentPayment.AvaloniaClient.runtimeconfig.json
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/StudentPayment.AvaloniaClient.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/StudentPayment.AvaloniaClient.pdb
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Avalonia.Base.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Avalonia.Controls.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Avalonia.DesignerSupport.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Avalonia.Dialogs.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Avalonia.Markup.Xaml.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Avalonia.Markup.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Avalonia.Metal.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Avalonia.MicroCom.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Avalonia.OpenGL.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Avalonia.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Avalonia.Controls.ColorPicker.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Avalonia.Controls.DataGrid.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Avalonia.Desktop.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Avalonia.Diagnostics.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Avalonia.Fonts.Inter.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Avalonia.FreeDesktop.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Avalonia.Native.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Avalonia.Remote.Protocol.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Avalonia.Skia.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Avalonia.Themes.Fluent.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Avalonia.Themes.Simple.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Avalonia.Win32.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Avalonia.X11.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/HarfBuzzSharp.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/MicroCom.Runtime.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Microsoft.CodeAnalysis.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.Scripting.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Microsoft.CodeAnalysis.Scripting.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/SkiaSharp.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/System.IO.Pipelines.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/Tmds.DBus.Protocol.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Scripting.resources.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/runtimes/win-arm64/native/av_libglesv2.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/runtimes/win-x64/native/av_libglesv2.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/runtimes/win-x86/native/av_libglesv2.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/runtimes/osx/native/libAvaloniaNative.dylib
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/runtimes/linux-arm/native/libHarfBuzzSharp.so
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/runtimes/linux-arm64/native/libHarfBuzzSharp.so
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/runtimes/linux-musl-x64/native/libHarfBuzzSharp.so
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/runtimes/linux-x64/native/libHarfBuzzSharp.so
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/runtimes/osx/native/libHarfBuzzSharp.dylib
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/runtimes/win-arm64/native/libHarfBuzzSharp.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/runtimes/win-x64/native/libHarfBuzzSharp.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/runtimes/win-x86/native/libHarfBuzzSharp.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/runtimes/linux-arm/native/libSkiaSharp.so
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/runtimes/linux-arm64/native/libSkiaSharp.so
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/runtimes/linux-musl-x64/native/libSkiaSharp.so
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/runtimes/linux-x64/native/libSkiaSharp.so
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/runtimes/osx/native/libSkiaSharp.dylib
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/runtimes/win-arm64/native/libSkiaSharp.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/runtimes/win-x64/native/libSkiaSharp.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/bin/Debug/net8.0/runtimes/win-x86/native/libSkiaSharp.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/obj/Debug/net8.0/StudentPayment.AvaloniaClient.csproj.AssemblyReference.cache
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/obj/Debug/net8.0/Avalonia/Resources.Inputs.cache
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/obj/Debug/net8.0/Avalonia/resources
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/obj/Debug/net8.0/StudentPayment.AvaloniaClient.GeneratedMSBuildEditorConfig.editorconfig
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/obj/Debug/net8.0/StudentPayment.AvaloniaClient.AssemblyInfoInputs.cache
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/obj/Debug/net8.0/StudentPayment.AvaloniaClient.AssemblyInfo.cs
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/obj/Debug/net8.0/StudentPayment.AvaloniaClient.csproj.CoreCompileInputs.cache
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/obj/Debug/net8.0/Avalonia/references
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/obj/Debug/net8.0/Avalonia/original.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/obj/Debug/net8.0/Avalonia/original.pdb
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/obj/Debug/net8.0/Avalonia/original.ref.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/obj/Debug/net8.0/refint/StudentPayment.AvaloniaClient.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/obj/Debug/net8.0/StudentPayment.AvaloniaClient.dll
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/obj/Debug/net8.0/StudentPayment.AvaloniaClient.pdb
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/obj/Debug/net8.0/StudentP.F772336F.Up2Date
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/obj/Debug/net8.0/StudentPayment.AvaloniaClient.genruntimeconfig.cache
+/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/obj/Debug/net8.0/ref/StudentPayment.AvaloniaClient.dll

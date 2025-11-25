@@ -60,8 +60,6 @@ public class MainWindowViewModel : ObservableObject
         AddPriceCommand    = new RelayCommand(_ => AddPrice());
         SavePriceCommand   = new RelayCommand(async _ => await SavePriceAsync());
         DeletePriceCommand = new RelayCommand(async _ => await DeletePriceAsync());
-
-        _ = LoadAsync();
     }
 
     public async Task LoadAsync()

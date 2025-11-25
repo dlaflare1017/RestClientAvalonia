@@ -13,12 +13,15 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = StudentPayment.AvaloniaClient
-build_property.ProjectDir = /Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/
+build_property.ProjectDir = /Users/onetime/Desktop/JWT API/StudentPayment.AvaloniaClient/
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 
-[/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/App.axaml]
+[/Users/onetime/Desktop/JWT API/StudentPayment.AvaloniaClient/App.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/Views/MainWindow.axaml]
+[/Users/onetime/Desktop/JWT API/StudentPayment.AvaloniaClient/Views/LoginWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[/Users/onetime/Desktop/JWT API/StudentPayment.AvaloniaClient/Views/MainWindow.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml

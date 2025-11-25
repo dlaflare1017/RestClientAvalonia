@@ -16,4 +16,14 @@
     <PackageReference Condition="'$(Configuration)' == 'Debug'" Include="Avalonia.Diagnostics" Version="11.0.10" />
   </ItemGroup>
 
+  <Target Name="RemoveQuarantineAttribute" AfterTargets="Publish" Condition="'$(OS)' == 'Unix'">
+    <Exec Command="xattr -d com.apple.quarantine $(PublishDir)StudentPayment.AvaloniaClient 2>/dev/null || true" />
+  </Target>
+
+  <Target Name="RemoveQuarantineAttributeAfterBuild" AfterTargets="Build" Condition="'$(OS)' == 'Unix' AND '$(OutputType)' == 'WinExe'">
+    <Exec Command="xattr -d com.apple.quarantine '$(OutputPath)$(AssemblyName)' 2>/dev/null || true" />
+    <Exec Command="xattr -d com.apple.provenance '$(OutputPath)$(AssemblyName)' 2>/dev/null || true" />
+    <Exec Command="chmod +x '$(OutputPath)$(AssemblyName)'" />
+  </Target>
+
 </Project>

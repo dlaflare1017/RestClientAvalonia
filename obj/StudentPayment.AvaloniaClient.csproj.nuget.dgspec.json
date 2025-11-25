@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/StudentPayment.AvaloniaClient.csproj": {}
+    "/Users/onetime/Desktop/JWT API/StudentPayment.AvaloniaClient/StudentPayment.AvaloniaClient.csproj": {}
   },
   "projects": {
-    "/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/StudentPayment.AvaloniaClient.csproj": {
+    "/Users/onetime/Desktop/JWT API/StudentPayment.AvaloniaClient/StudentPayment.AvaloniaClient.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/StudentPayment.AvaloniaClient.csproj",
+        "projectUniqueName": "/Users/onetime/Desktop/JWT API/StudentPayment.AvaloniaClient/StudentPayment.AvaloniaClient.csproj",
         "projectName": "StudentPayment.AvaloniaClient",
-        "projectPath": "/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/StudentPayment.AvaloniaClient.csproj",
+        "projectPath": "/Users/onetime/Desktop/JWT API/StudentPayment.AvaloniaClient/StudentPayment.AvaloniaClient.csproj",
         "packagesPath": "/Users/onetime/.nuget/packages/",
-        "outputPath": "/Users/onetime/Desktop/StudentPayment.AvaloniaClient 2/obj/",
+        "outputPath": "/Users/onetime/Desktop/JWT API/StudentPayment.AvaloniaClient/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/onetime/.nuget/NuGet/NuGet.Config"

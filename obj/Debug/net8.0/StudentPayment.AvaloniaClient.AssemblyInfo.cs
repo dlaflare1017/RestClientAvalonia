@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("StudentPayment.AvaloniaClient")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+df396e3b095cae95dcd76658586211c527b84958")]
 [assembly: System.Reflection.AssemblyProductAttribute("StudentPayment.AvaloniaClient")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StudentPayment.AvaloniaClient")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

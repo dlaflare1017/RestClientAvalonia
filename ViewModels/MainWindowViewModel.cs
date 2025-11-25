@@ -103,7 +103,7 @@ public class MainWindowViewModel : ObservableObject
         {
             FullName = "Новый студент",
             AdmissionYear = System.DateTime.Now.Year,
-            SpecialtyCode = PriceLists.FirstOrDefault()?.SpecialtyCode ?? string.Empty,
+            SpecialtyName = PriceLists.FirstOrDefault()?.SpecialtyCode ?? string.Empty,
             PaidAmount = 0m
         };
 

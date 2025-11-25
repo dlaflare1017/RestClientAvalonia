@@ -45,7 +45,7 @@
                 <DataGridTextColumn Header="Id" Binding="{Binding Id}" IsReadOnly="True" />
                 <DataGridTextColumn Header="ФИО" Binding="{Binding FullName}" />
                 <DataGridTextColumn Header="Год поступления" Binding="{Binding AdmissionYear}" />
-                <DataGridTextColumn Header="Спец. код" Binding="{Binding SpecialtyCode}" />
+                <DataGridTextColumn Header="Спец. код" Binding="{Binding SpecialtyName}" />
                 <DataGridTextColumn Header="Оплачено" Binding="{Binding PaidAmount}" />
               </DataGrid.Columns>
             </DataGrid>
@@ -64,7 +64,7 @@
               <TextBox Text="{Binding SelectedStudent.AdmissionYear}" />
 
               <TextBlock Text="Специальность (код)"/>
-              <TextBox Text="{Binding SelectedStudent.SpecialtyCode}" />
+              <TextBox Text="{Binding SelectedStudent.SpecialtyName}" />
 
               <TextBlock Text="Оплачено"/>
               <TextBox Text="{Binding SelectedStudent.PaidAmount}" />

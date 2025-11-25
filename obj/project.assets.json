@@ -4374,11 +4374,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/onetime/Desktop/JWT API/StudentPayment.AvaloniaClient/StudentPayment.AvaloniaClient.csproj",
+      "projectUniqueName": "/Users/onetime/Desktop/JWT API/JWT LAST/StudentPayment.AvaloniaClient/StudentPayment.AvaloniaClient.csproj",
       "projectName": "StudentPayment.AvaloniaClient",
-      "projectPath": "/Users/onetime/Desktop/JWT API/StudentPayment.AvaloniaClient/StudentPayment.AvaloniaClient.csproj",
+      "projectPath": "/Users/onetime/Desktop/JWT API/JWT LAST/StudentPayment.AvaloniaClient/StudentPayment.AvaloniaClient.csproj",
       "packagesPath": "/Users/onetime/.nuget/packages/",
-      "outputPath": "/Users/onetime/Desktop/JWT API/StudentPayment.AvaloniaClient/obj/",
+      "outputPath": "/Users/onetime/Desktop/JWT API/JWT LAST/StudentPayment.AvaloniaClient/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/onetime/.nuget/NuGet/NuGet.Config"
